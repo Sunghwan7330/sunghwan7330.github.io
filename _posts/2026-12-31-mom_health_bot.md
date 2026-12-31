@@ -153,6 +153,11 @@ last_modified_at: 2026-12-31
 
 * 음성 메시지는 처리하지 않고, 글로 보내달라고 안내
 
+## 8. 회고
+
+* 목적은 어머니가 쓰기 좋은 봇을 만드는 것
+* 어머니가 쓰면서 불편해하시는 점이 있으면 계속 개선할 예정
+
 ---
 
 **소스코드**: [github.com/Sunghwan7330/mom_health_bot](https://github.com/Sunghwan7330/mom_health_bot)
