@@ -37,8 +37,8 @@
   <!-- LLM -->
   <rect x="470" y="150" width="180" height="110" rx="10" fill="#3b4252" stroke="#8fb37a" stroke-width="1.5"/>
   <text x="560" y="185" fill="#f2f4f8" font-size="16" text-anchor="middle" font-weight="600">LLM</text>
-  <text x="560" y="208" fill="#c3cad6" font-size="12" text-anchor="middle">Gemini / Claude</text>
-  <text x="560" y="228" fill="#c3cad6" font-size="12" text-anchor="middle">(전환 가능)</text>
+  <text x="560" y="208" fill="#c3cad6" font-size="12" text-anchor="middle">Gemini / Claude API</text>
+  <text x="560" y="228" fill="#c3cad6" font-size="12" text-anchor="middle">Claude Code CLI (전환 가능)</text>
 
   <!-- 저장소 -->
   <rect x="230" y="340" width="180" height="100" rx="10" fill="#3b4252" stroke="#6b7a99" stroke-width="1.5"/>
